@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>¿te puedo preguntar algo?</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="card">
+    <div class="image-placeholder" role="img" aria-label="Espacio reservado para imagen">
+      <img src="image.png" alt="">
+    </div>
+    <h1 class="title">¿Quisieras salir conmigo?</h1>
+    <div class="buttons">
+      <button type="button" class="btn btn-yes">Sí</button>
+      <button type="button" class="btn btn-no" id="btnNo">No</button>
+    </div>
+  </main>
+
+  <div class="modal-overlay" id="successModal" aria-hidden="true">
+    <section class="modal-card" role="dialog" aria-modal="true" aria-labelledby="successTitle">
+      <div class="modal-image">
+        <img src="descarga.png" alt="Ilustración de celebración">
+      </div>
+      <p class="modal-eyebrow">¡Qué bien!</p>
+      <h2 class="modal-title" id="successTitle">Gracias, me haces muy feliz! ❤️</h2>
+      <p class="modal-text">Estoy súper contento de que digas que sí.</p>
+      <p class="modal-text">Dime entonces, ¿te gustaría ir a comer algo?</p>
+      <p class="modal-text">Si aceptaste me avisas</p>
+      <button type="button" class="btn modal-close" id="closeModalBtn">Cerrar</button>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
